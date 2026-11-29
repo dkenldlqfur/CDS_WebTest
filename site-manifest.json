@@ -178,8 +178,8 @@
     },
     {
       "path": "assets/data/records/cities.json",
-      "size": 177899,
-      "sha256": "9a11f78e8eb42e48b65d58a2e8f1f65708765d78b9ef1fe52b8ade0d2b41344c"
+      "size": 177903,
+      "sha256": "00274e497a4b8bbdfba5e850809826789aaab3e81cb89b0a38e988a479a16a7f"
     },
     {
       "path": "assets/data/records/creation_age_adjustments.json",
@@ -258,8 +258,8 @@
     },
     {
       "path": "assets/data/records/ship_types.json",
-      "size": 5149,
-      "sha256": "6158c1db3e875297712d8ce52443292fa76bf809172d39800a565ae72e064fc1"
+      "size": 7849,
+      "sha256": "3aa82de044fc6b5510982f9fabec4ef347b7da9ad68fbda4ffbec2d9bfd03d81"
     },
     {
       "path": "assets/data/records/stock_sizes.json",
@@ -997,6 +997,21 @@
       "sha256": "f03e1b7873661b6c71a3b212bf3f1ee7e5e852604ab6efb8cffdc930efaef5b5"
     },
     {
+      "path": "assets/videos/S08_0001.ogv",
+      "size": 123793,
+      "sha256": "695373efc134a2ded201e03478634085835707c22448883da5ab158a3d1644aa"
+    },
+    {
+      "path": "assets/videos/S09_0001.ogv",
+      "size": 202223,
+      "sha256": "9307cbe3f2c21504b13c8b5afb48221d4050487b3e25e6829bcf479527e35191"
+    },
+    {
+      "path": "assets/videos/S10_0001.ogv",
+      "size": 276475,
+      "sha256": "2df2bd201a8b7d0a1c0dfeafb3be9d03edeef2c0e0cf68c80337b91087c18333"
+    },
+    {
       "path": "assets-achievements.pck",
       "size": 216760,
       "sha256": "d55654469871641a6c8983596f1b9e72620d2e36564ca4299bbd4e4066b98871"
@@ -1108,8 +1123,8 @@
     },
     {
       "path": "assets-manifest.json",
-      "size": 53227,
-      "sha256": "5579f0d02aa45e785ea557026bc96bce7a23f58a6efa8cf9261d75ead879d4fb"
+      "size": 54183,
+      "sha256": "c872435749b58e18bf4dc2fc3e46bb835597197dd2721039488921d067f74fca"
     },
     {
       "path": "assets-misc.pck",
@@ -1142,6 +1157,11 @@
       "sha256": "2f2a51a1b8af160f55e2f5d4da01f206a8d37997cad38533e09fc650f27b0ae2"
     },
     {
+      "path": "assets-ships.pck",
+      "size": 368976,
+      "sha256": "b783e4a15186db08736c3730299a98b455cf3d58dca2110e4537a24dd690bca1"
+    },
+    {
       "path": "assets-world-city.pck",
       "size": 14808,
       "sha256": "3df3fab81fb69502ed01e16b42269ab3ac85235896771e542ad5584c11e95cc4"
@@ -1153,13 +1173,13 @@
     },
     {
       "path": "build-version.json",
-      "size": 10003,
-      "sha256": "3deb93bab8015c46b9c8acad8408fadf1b8a3de006c9ba7b32d84f899286c122"
+      "size": 10371,
+      "sha256": "947e814032832dce5b5567355c2b24df983f576000bde9021a73cfe726892293"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10837402,
-      "sha256": "014bf949ac56809ccf9f153f4c9ef3f3ea9122774dac9e5e24e3acfe6c15e082"
+      "size": 10882789,
+      "sha256": "ceb316e6e52f3e7ebdd264f41d0b16f6842981e6a044115752a2e142f7b04afd"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1169,12 +1189,12 @@
     {
       "path": "game-data.pck",
       "size": 11118116,
-      "sha256": "dbf0f9fbfbd5efea272496b15781c3095bce5fbb7287dc08cfb195bbb35ab07e"
+      "sha256": "b35e990565f4c8daea01cef975b81e828e78f8d3c51457d5069e6f9603f92ae5"
     },
     {
       "path": "gameplay.pck",
-      "size": 2166132,
-      "sha256": "d8867e0920aa31fba201949f862abc667e1f63a877816eacc7d869d89db8c556"
+      "size": 2199248,
+      "sha256": "fe5b9107c5180f6e577513df3ea59891bb28381f3f1a07176c72a6d801d00414"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1193,8 +1213,8 @@
     },
     {
       "path": "index.html",
-      "size": 91520,
-      "sha256": "9a4cb60981e42d49bf6879b2ef5078ef6dd569abfa98228d9b40e9139453dbe8"
+      "size": 92330,
+      "sha256": "df6dec8f814927d72bc52665228679ad653bd16d4ccc1f9f5625e1ddd89f4cf7"
     },
     {
       "path": "index.icon.png",
@@ -1208,8 +1228,8 @@
     },
     {
       "path": "index.pck",
-      "size": 23534716,
-      "sha256": "e143de6157c0c370e72b7f75541b9466c873e7590ca8592577edf78d93c19a6c"
+      "size": 23543036,
+      "sha256": "e3ae5ca48ca2f6afdda40d575b41414c9c8130c54c7cb24574b628c70419ffec"
     },
     {
       "path": "index.png",

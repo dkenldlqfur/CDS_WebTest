@@ -1,33 +1,33 @@
 {
-  "version": "1.4.11",
+  "version": "1.4.17",
   "channel": "web-test",
-  "built_at": "2026-11-27T05:01:52.299625+00:00",
-  "prepared_at": "2026-11-27T05:02:02.910792+00:00",
+  "built_at": "2026-11-29T09:40:11.997230+00:00",
+  "prepared_at": "2026-11-29T09:40:51.188164+00:00",
   "source_branch": "world-preset",
-  "source_commit": "7a15eb393eb835a6a92871dbe0cd24d0daf48fcd",
+  "source_commit": "124bec854325d51fdfe22efa988e0c221d622625",
   "source_worktree_dirty": true,
-  "source_worktree_sha256": "b4aa84dfa94a90a8f1aab61221f53d0d56f09f78ac205f2d7cf5aed142d7db21",
-  "source_file_count": 2060,
-  "pck_sha256": "e143de6157c0c370e72b7f75541b9466c873e7590ca8592577edf78d93c19a6c",
-  "wasm_sha256": "014bf949ac56809ccf9f153f4c9ef3f3ea9122774dac9e5e24e3acfe6c15e082",
-  "native_sha256": "014bf949ac56809ccf9f153f4c9ef3f3ea9122774dac9e5e24e3acfe6c15e082",
+  "source_worktree_sha256": "c0f8c4d7e182fd0a3714586b71accc6b7e29f737cccedebb73f01e2b0ce1593b",
+  "source_file_count": 2178,
+  "pck_sha256": "e3ae5ca48ca2f6afdda40d575b41414c9c8130c54c7cb24574b628c70419ffec",
+  "wasm_sha256": "ceb316e6e52f3e7ebdd264f41d0b16f6842981e6a044115752a2e142f7b04afd",
+  "native_sha256": "ceb316e6e52f3e7ebdd264f41d0b16f6842981e6a044115752a2e142f7b04afd",
   "packs": [
     {
       "url": "index.pck",
-      "size": 23534716,
-      "sha256": "e143de6157c0c370e72b7f75541b9466c873e7590ca8592577edf78d93c19a6c",
+      "size": 23543036,
+      "sha256": "e3ae5ca48ca2f6afdda40d575b41414c9c8130c54c7cb24574b628c70419ffec",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2166132,
-      "sha256": "d8867e0920aa31fba201949f862abc667e1f63a877816eacc7d869d89db8c556",
+      "size": 2199248,
+      "sha256": "fe5b9107c5180f6e577513df3ea59891bb28381f3f1a07176c72a6d801d00414",
       "deferred": false
     },
     {
       "url": "game-data.pck",
       "size": 11118116,
-      "sha256": "dbf0f9fbfbd5efea272496b15781c3095bce5fbb7287dc08cfb195bbb35ab07e",
+      "sha256": "b35e990565f4c8daea01cef975b81e828e78f8d3c51457d5069e6f9603f92ae5",
       "deferred": false
     },
     {
@@ -274,6 +274,12 @@
       "deferred": false
     },
     {
+      "url": "assets-ships.pck",
+      "size": 368976,
+      "sha256": "b783e4a15186db08736c3730299a98b455cf3d58dca2110e4537a24dd690bca1",
+      "deferred": false
+    },
+    {
       "url": "assets-world-city.pck",
       "size": 14808,
       "sha256": "3df3fab81fb69502ed01e16b42269ab3ac85235896771e542ad5584c11e95cc4",
@@ -296,6 +302,10 @@
   "changes": [
     "preset-content-membership-and-picker-fixes",
     "environment-per-preset",
-    "story-events-independent-of-presets"
+    "story-events-independent-of-presets",
+    "main-1.4.17-merged",
+    "protagonist-young-older-portrait-pair-container",
+    "uncached-user-portrait-gallery-loading",
+    "portrait-catalog-process-lock-and-exit-recovery"
   ]
 }
