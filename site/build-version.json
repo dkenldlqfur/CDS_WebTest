@@ -1,27 +1,19 @@
 {
   "version": "1.4.20",
   "channel": "web-test",
-  "built_at": "2026-11-30T01:48:30.145480+00:00",
-  "prepared_at": "2026-11-30T01:49:01.400941+00:00",
-  "source_branch": "world-preset",
-  "source_commit": "e4707245f369ea8d57c539d9e8383950c68e8d69",
-  "source_worktree_dirty": true,
-  "source_worktree_sha256": "a307b796845b2709c6aca5f35c8d5ed67ab94ee253329edd3ae27e33f32037b0",
-  "source_file_count": 2557,
-  "pck_sha256": "c9fdd296830edaef24471cc583c163efc1dc77f832964895789e2553528f0d8e",
-  "wasm_sha256": "1d17d769d322aa186900d8b808ac41b3f57504535338e144fa4ba16717fd9e11",
-  "native_sha256": "1d17d769d322aa186900d8b808ac41b3f57504535338e144fa4ba16717fd9e11",
+  "built_at": "2026-11-30T04:26:46.417603+00:00",
+  "pck_sha256": "0a9a953c12c450cbe6e0c4439eed25cff14e554b64d1b55e501d7a5db6ab2350",
   "packs": [
     {
       "url": "index.pck",
-      "size": 23543532,
-      "sha256": "c9fdd296830edaef24471cc583c163efc1dc77f832964895789e2553528f0d8e",
+      "size": 23520940,
+      "sha256": "0a9a953c12c450cbe6e0c4439eed25cff14e554b64d1b55e501d7a5db6ab2350",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2218792,
-      "sha256": "6fcfa38f2f88c0c6d1c5a8b6b797209ccd93b15de2567c91b2f4a28151744dfe",
+      "size": 2230656,
+      "sha256": "3978b211d4050cce85a263e070fc12a137d7cf66f9d39a575e4fb5afb0e46153",
       "deferred": false
     },
     {
@@ -298,13 +290,13 @@
       "deferred": true
     }
   ],
-  "gameplay_executed": false,
-  "changes": [
-    "base-catalog-reference-and-world-overrides",
-    "preserved-basic-and-baekdong-su-worlds",
-    "world-local-content-edits-and-removal",
-    "protagonist-young-and-mature-portrait-pairs",
-    "main-1.4.20-merged",
-    "loot-actions-arrow-insets-and-draw-capture-fixes"
-  ]
+  "native_sha256": "31ee07f75867bf53648c03ad4a0506ad8a41f486f9c0777cbde36cc04e3f98a5",
+  "prepared_at": "2026-11-30T04:28:09.294277+00:00",
+  "source_branch": "world-preset",
+  "source_commit": "e4707245f369ea8d57c539d9e8383950c68e8d69",
+  "source_worktree_dirty": true,
+  "source_worktree_sha256": "9789e04013a90a0790608fcf30b267b924059b4bd91f015c77ad922c19586a8d",
+  "source_file_count": 7657,
+  "wasm_sha256": "31ee07f75867bf53648c03ad4a0506ad8a41f486f9c0777cbde36cc04e3f98a5",
+  "gameplay_executed": false
 }
