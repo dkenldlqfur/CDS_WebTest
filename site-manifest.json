@@ -188,8 +188,8 @@
     },
     {
       "path": "assets/data/records/creation_occupations.json",
-      "size": 1578,
-      "sha256": "fc6caae3e782e842ed96729d0be3636f75347c1f445ffef530c514589f5fd864"
+      "size": 3106,
+      "sha256": "90eb7575c4a35964824515f53e8efcbf4ad4b1c98846c7a35cc7df1b6190e2a7"
     },
     {
       "path": "assets/data/records/cultures.json",
@@ -1124,7 +1124,7 @@
     {
       "path": "assets-manifest.json",
       "size": 54183,
-      "sha256": "bab7b400563bd764d461b8b83f944d99e829224c34403aa434493da9ade1cf72"
+      "sha256": "a0f724c6d76e010cf702458d792740d0150e7bf41acddff04f8e988e5f2f569d"
     },
     {
       "path": "assets-misc.pck",
@@ -1174,12 +1174,12 @@
     {
       "path": "build-version.json",
       "size": 10038,
-      "sha256": "9227d037a1501cbeb8ddada2188190a42cea6a43140df1dc30e7974c881ee4e8"
+      "sha256": "c4c37aadae3c5c5afade4124a56034fc7c28a20c6f9650be921a7f817f28b448"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10893212,
-      "sha256": "9a7db002ead6ced33e8e07e8a7dae41a3a3dcfd785fd700f013771a18e91374f"
+      "size": 10925328,
+      "sha256": "2355cd4f78830423570c64205a316b1cf005c3ba4c280e07199ffca37350c1e3"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1188,13 +1188,13 @@
     },
     {
       "path": "game-data.pck",
-      "size": 14152544,
-      "sha256": "04f6c0ce1e45a716e0bec8e3473dc0d76ebd0c52a68b1679620e8b912b441239"
+      "size": 14165392,
+      "sha256": "a850196a247b930d5547e34c29859fb0c6c9963de3f5651684d2838f6f8dca44"
     },
     {
       "path": "gameplay.pck",
-      "size": 2231872,
-      "sha256": "8be77d72070bdc80aebbc7d8da270be31440efb96bf89e1977eef069db3998ba"
+      "size": 2239184,
+      "sha256": "ae9e8dc99cb306936b720fc1fced2836b8c317f8697566730f70c861d9d75f61"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1214,7 +1214,7 @@
     {
       "path": "index.html",
       "size": 92330,
-      "sha256": "3f3068a7d98727be8636d2557543e333861f8c5687de22329bcfa77a30c974e3"
+      "sha256": "1e93e6b038104bf847719766a4496116bcfe9e0789b6d254db0e4a70c85f008c"
     },
     {
       "path": "index.icon.png",
@@ -1228,8 +1228,8 @@
     },
     {
       "path": "index.pck",
-      "size": 23544316,
-      "sha256": "0b83c99bac4d050f96fc712e163ab60ede6f6b15171bc98298e5b83f84ed9134"
+      "size": 23547132,
+      "sha256": "867e30c517dcb2066231b0f81a66028ac214fe920619a66e2ba419c69b3fad1a"
     },
     {
       "path": "index.png",

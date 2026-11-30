@@ -311,8 +311,8 @@
     {
       "url": "assets/data/records/creation_occupations.json",
       "path": "/cds95/data/records/creation_occupations.json",
-      "size": 1578,
-      "sha256": "fc6caae3e782e842ed96729d0be3636f75347c1f445ffef530c514589f5fd864",
+      "size": 3106,
+      "sha256": "90eb7575c4a35964824515f53e8efcbf4ad4b1c98846c7a35cc7df1b6190e2a7",
       "aliases": [],
       "deferred": false
     },
@@ -1392,20 +1392,20 @@
   "packs": [
     {
       "url": "index.pck",
-      "size": 23544316,
-      "sha256": "0b83c99bac4d050f96fc712e163ab60ede6f6b15171bc98298e5b83f84ed9134",
+      "size": 23547132,
+      "sha256": "867e30c517dcb2066231b0f81a66028ac214fe920619a66e2ba419c69b3fad1a",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2231872,
-      "sha256": "8be77d72070bdc80aebbc7d8da270be31440efb96bf89e1977eef069db3998ba",
+      "size": 2239184,
+      "sha256": "ae9e8dc99cb306936b720fc1fced2836b8c317f8697566730f70c861d9d75f61",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 14152544,
-      "sha256": "04f6c0ce1e45a716e0bec8e3473dc0d76ebd0c52a68b1679620e8b912b441239",
+      "size": 14165392,
+      "sha256": "a850196a247b930d5547e34c29859fb0c6c9963de3f5651684d2838f6f8dca44",
       "deferred": false
     },
     {
