@@ -3468,6 +3468,18 @@
       "effect": -1,
       "category": 0,
       "hint_id": -1
+    },
+    {
+      "id": 289,
+      "user_added": 0,
+      "description_key": "item.arctic_route_map.description",
+      "name_key": "item.arctic_route_map.name",
+      "image": 58,
+      "buy_price": 100000,
+      "sell_price": 18000,
+      "effect": 30,
+      "category": 5,
+      "hint_id": -1
     }
   ]
 }

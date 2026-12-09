@@ -52,8 +52,8 @@
     {
       "url": "assets/core/HISTCHR.CDS",
       "path": "/cds95/HISTCHR.CDS",
-      "size": 17893,
-      "sha256": "8c0ffc45981d25539b64cf7032d8dfbb15804ba6fcc3eb1b0bdb5b574a4f96bd",
+      "size": 17983,
+      "sha256": "fb111aae28b7fa05949d07dd8044301028ee12d4ddc8401cb630f52d03881f98",
       "aliases": [],
       "deferred": false
     },
@@ -223,8 +223,8 @@
     {
       "url": "assets/data/story.json",
       "path": "/cds95/data/story.json",
-      "size": 1883,
-      "sha256": "6768250d403d517a415b5cb1b5f68530d5d0fa5172e6cbce94692b9571d926c0",
+      "size": 1981,
+      "sha256": "7a00376b841df6ca0c6e265fee923274f6c15f2b16fca2f9205ebbf23fe5ca51",
       "aliases": [],
       "deferred": false
     },
@@ -295,8 +295,8 @@
     {
       "url": "assets/data/records/cities.json",
       "path": "/cds95/data/records/cities.json",
-      "size": 177903,
-      "sha256": "00274e497a4b8bbdfba5e850809826789aaab3e81cb89b0a38e988a479a16a7f",
+      "size": 178129,
+      "sha256": "e54fe4a6d1bff2d1bbf3bcc5f55ed3fc1a925a915b97f8eaf9fa4587c0147c3d",
       "aliases": [],
       "deferred": false
     },
@@ -311,8 +311,8 @@
     {
       "url": "assets/data/records/creation_occupations.json",
       "path": "/cds95/data/records/creation_occupations.json",
-      "size": 3106,
-      "sha256": "90eb7575c4a35964824515f53e8efcbf4ad4b1c98846c7a35cc7df1b6190e2a7",
+      "size": 1578,
+      "sha256": "fc6caae3e782e842ed96729d0be3636f75347c1f445ffef530c514589f5fd864",
       "aliases": [],
       "deferred": false
     },
@@ -367,8 +367,8 @@
     {
       "url": "assets/data/records/items.json",
       "path": "/cds95/data/records/items.json",
-      "size": 78517,
-      "sha256": "53c438349629f6b729ef2787c77e403dd9ccc47bbfc114eaeaa789dfb18e37ea",
+      "size": 78826,
+      "sha256": "73aa9cd63223da629d64925448d82eadabf6cc0d746851101a1fa58b703b7479",
       "aliases": [],
       "deferred": false
     },
@@ -1392,20 +1392,20 @@
   "packs": [
     {
       "url": "index.pck",
-      "size": 23554348,
-      "sha256": "012d93c6f268a700b27c2127ffe76a99491b69c9a02adc42b2cf758ecd17e2ad",
+      "size": 23560828,
+      "sha256": "359c9e6deb1f4d68e4270cfd18c0f048bfa54bb819099a7424bc251e96366214",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2241092,
-      "sha256": "4c9199edd292088414229aab6793b0c04c7b685f173380e9fc1ea5673c47dd11",
+      "size": 2108388,
+      "sha256": "32a382a11d1904be86be7e992a1aa677c48e04bb33d712279c5ef4e38f44b2cb",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 14158256,
-      "sha256": "ad1580ef48c62a14e87ae8567c576670a9cd596d8c901c8e67a51603aa9af387",
+      "size": 11170660,
+      "sha256": "6372164c7a8eb1522046ae1a52e35a70c32bc85f73a28511965ce78a52e93ee5",
       "deferred": false
     },
     {
@@ -1590,8 +1590,8 @@
     },
     {
       "url": "assets-hint_illustrations.pck",
-      "size": 4947540,
-      "sha256": "0578c4e0a3ee9c8fd0975776386a86c2b96dd4b9219c100655064ea33668a6ee",
+      "size": 5189112,
+      "sha256": "5bd85268c9ec53bccc47e7aa3fe14a0dc3c766527c779051f81441bc48e8766b",
       "deferred": false
     },
     {
@@ -1613,13 +1613,13 @@
     },
     {
       "url": "assets-mpcg.pck",
-      "size": 31171376,
-      "sha256": "ce0fcca64bfa6a06f5f8a873c6a437058dc7a2ed7efa0e93a6f86ae79217347b",
+      "size": 31141440,
+      "sha256": "11aeba145eb8f34bbab1dba74a153769700ecec1a358c0a6e2bd52dcf3ac7609",
       "deferred": false,
       "mobile": {
         "url": "mobile/assets-mpcg.pck",
-        "size": 5750592,
-        "sha256": "dfa5747632096cbeebabc799d481c449457271dce14ee85ce68a1a7bbba7512d"
+        "size": 5762784,
+        "sha256": "e270bf6b781c642e6c839d5367cd31fb49691d97c5964d9534ea49751d062261"
       }
     },
     {
