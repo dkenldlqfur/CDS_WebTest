@@ -3480,6 +3480,68 @@
       "effect": 30,
       "category": 5,
       "hint_id": -1
+    },
+    {
+      "id": 290,
+      "user_added": 0,
+      "description_key": "item.star_chart.description",
+      "name_key": "item.star_chart.name",
+      "image": 58,
+      "buy_price": 4500,
+      "sell_price": 2250,
+      "effect": -1,
+      "category": 2,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 7,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 291,
+      "user_added": 0,
+      "description_key": "item.chinese_phrasebook.description",
+      "name_key": "item.chinese_phrasebook.name",
+      "image": 274,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 7,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 292,
+      "user_added": 0,
+      "description_key": "item.fencing_manual.description",
+      "name_key": "item.fencing_manual.name",
+      "image": 267,
+      "buy_price": 5500,
+      "sell_price": 2750,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 2,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 2,
+          "amount": 5
+        }
+      ]
     }
   ]
 }

@@ -1,25 +1,25 @@
 {
-  "version": "1.4.29",
+  "version": "1.5.0",
   "channel": "web-test",
-  "built_at": "2026-12-09T00:33:16.481088+00:00",
-  "pck_sha256": "359c9e6deb1f4d68e4270cfd18c0f048bfa54bb819099a7424bc251e96366214",
+  "built_at": "2026-12-14T05:19:56.563420+00:00",
+  "pck_sha256": "76c45a34196341b3ea9b57448623a0b178de402e04bdf010d5aeed74c9609de3",
   "packs": [
     {
       "url": "index.pck",
-      "size": 23560828,
-      "sha256": "359c9e6deb1f4d68e4270cfd18c0f048bfa54bb819099a7424bc251e96366214",
+      "size": 23595296,
+      "sha256": "76c45a34196341b3ea9b57448623a0b178de402e04bdf010d5aeed74c9609de3",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2108388,
-      "sha256": "32a382a11d1904be86be7e992a1aa677c48e04bb33d712279c5ef4e38f44b2cb",
+      "size": 2251556,
+      "sha256": "89d116fd4b8bcde667a33d639d8da4c7b7387b3a23ac4c65e97cf2fda91ebd70",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 11170660,
-      "sha256": "6372164c7a8eb1522046ae1a52e35a70c32bc85f73a28511965ce78a52e93ee5",
+      "size": 14217072,
+      "sha256": "523d5140d27c74999048ab3d3fdfd9e28ce47ecd1536783a8b856505d6051c95",
       "deferred": false
     },
     {
@@ -290,7 +290,5 @@
       "deferred": true
     }
   ],
-  "native_sha256": "c2f3ba6548991ce6feccd1000466a52d4dbe114468fd08e9bf811a1d2312cc2a",
-  "build_id": "1.4.29-duel-palette-test",
-  "source_base": "1e856945da8e5d347fcb1166ca62e994288e0ce9"
+  "native_sha256": "7d57ea3feb754e161874d121cb8f3e673b42d1ed681ffadb3f9c520155b4ed98"
 }

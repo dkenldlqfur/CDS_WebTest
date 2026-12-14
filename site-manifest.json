@@ -7,16 +7,6 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "LICENSE.DroidSans.txt",
-      "size": 581,
-      "sha256": "d0588452395c674334105d9a39e4d8627c66080f45491013e877139581a78ed1"
-    },
-    {
-      "path": "LICENSE.Godot.txt",
-      "size": 1149,
-      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
-    },
-    {
       "path": "assets/core/BALANCE.CDS",
       "size": 115363,
       "sha256": "fcb63b2d3eaf2605ab469bae7895d05a06739acac9b1fd34fe54415c5470a2c8"
@@ -188,8 +178,8 @@
     },
     {
       "path": "assets/data/records/cities.json",
-      "size": 178129,
-      "sha256": "e54fe4a6d1bff2d1bbf3bcc5f55ed3fc1a925a915b97f8eaf9fa4587c0147c3d"
+      "size": 178132,
+      "sha256": "994023ffabb0c8c1307d122182df29e0c295592f275bc749220853277934b33b"
     },
     {
       "path": "assets/data/records/creation_age_adjustments.json",
@@ -198,8 +188,8 @@
     },
     {
       "path": "assets/data/records/creation_occupations.json",
-      "size": 1578,
-      "sha256": "fc6caae3e782e842ed96729d0be3636f75347c1f445ffef530c514589f5fd864"
+      "size": 3106,
+      "sha256": "90eb7575c4a35964824515f53e8efcbf4ad4b1c98846c7a35cc7df1b6190e2a7"
     },
     {
       "path": "assets/data/records/cultures.json",
@@ -233,8 +223,8 @@
     },
     {
       "path": "assets/data/records/items.json",
-      "size": 78826,
-      "sha256": "73aa9cd63223da629d64925448d82eadabf6cc0d746851101a1fa58b703b7479"
+      "size": 80244,
+      "sha256": "4568adf8f9e467b2b9af98e105fbb949d8adb67eb9842ee5772aeb9cf6355f91"
     },
     {
       "path": "assets/data/records/nations.json",
@@ -303,8 +293,153 @@
     },
     {
       "path": "assets/data/story.json",
-      "size": 1981,
-      "sha256": "7a00376b841df6ca0c6e265fee923274f6c15f2b16fca2f9205ebbf23fe5ca51"
+      "size": 1883,
+      "sha256": "6768250d403d517a415b5cb1b5f68530d5d0fa5172e6cbce94692b9571d926c0"
+    },
+    {
+      "path": "assets/discovery_animations/00.ogv",
+      "size": 141562,
+      "sha256": "d3148acff053cc107afefa9abed7f56ab21ad49f20f12570103cdbafbdf455d6"
+    },
+    {
+      "path": "assets/discovery_animations/01.ogv",
+      "size": 41157,
+      "sha256": "2cc32d3ca880043f37dba558791b489706d5410b97784a5b786120c2f5338d10"
+    },
+    {
+      "path": "assets/discovery_animations/02.ogv",
+      "size": 130248,
+      "sha256": "aaf408ed3af10b4134ac92840787027ce4c5030abe8fde696e9c41b222ac72e0"
+    },
+    {
+      "path": "assets/discovery_animations/03.ogv",
+      "size": 46895,
+      "sha256": "2899e334710b511bff3a146516c3559381a18c39c6c1ffb15b05bae64b8faf6f"
+    },
+    {
+      "path": "assets/discovery_animations/04.ogv",
+      "size": 34330,
+      "sha256": "2da197b4e0571402d1a97184467e52ba13e9de38221033754c01811796b0cb7d"
+    },
+    {
+      "path": "assets/discovery_animations/05.ogv",
+      "size": 69955,
+      "sha256": "a6e3af89a5d2b5bcff097183e857657289019582f62acec6bee80b2b22298d27"
+    },
+    {
+      "path": "assets/discovery_animations/06.ogv",
+      "size": 105538,
+      "sha256": "bad8e4956d5ad925176de1cd2cfbaf10f4e71292ad0a3b41a01719c11cee9aed"
+    },
+    {
+      "path": "assets/discovery_animations/07.ogv",
+      "size": 73794,
+      "sha256": "be91793a7cd98c345b645d88005b222c7aa4293444d6c9db2e76df8baa92599d"
+    },
+    {
+      "path": "assets/discovery_animations/08.ogv",
+      "size": 56049,
+      "sha256": "141d3638bdb33e1fde771147a8b8092266b697cb826e2646306281aadcebf774"
+    },
+    {
+      "path": "assets/discovery_animations/09.ogv",
+      "size": 72349,
+      "sha256": "f5455bebfe40f954c0a23f6a98818a9f1fb1bfcee596bd0109520b60ca1b8528"
+    },
+    {
+      "path": "assets/discovery_animations/10.ogv",
+      "size": 34994,
+      "sha256": "b6dde7726d40c57198e8c1599cd9f5f4a2c909b98f93d916e3fa5bbabc31d118"
+    },
+    {
+      "path": "assets/discovery_animations/11.ogv",
+      "size": 104740,
+      "sha256": "686e9b0f5ebcaa642c23ab4b1e041ee37dabe0514ed7f38cc75b1beec949d301"
+    },
+    {
+      "path": "assets/discovery_animations/12.ogv",
+      "size": 70221,
+      "sha256": "76acde6fe62bdf43436b90a27fef406cb91a9a3677635e3037e9dd95ccaaab80"
+    },
+    {
+      "path": "assets/discovery_animations/13.ogv",
+      "size": 61259,
+      "sha256": "d4719cd9cc83f5bd8e72a65adf166ed378bbefc595f773a1f536044070567b6d"
+    },
+    {
+      "path": "assets/discovery_animations/14.ogv",
+      "size": 50980,
+      "sha256": "a1f032b1910f711a9b1e2279891c6c2d6a49684518c8e4e56eaa3ba590ab6a06"
+    },
+    {
+      "path": "assets/discovery_animations/15.ogv",
+      "size": 52010,
+      "sha256": "04c48eaabe3e6305fc40486df49098faf84f6856f4dad3620ded37ffb46a1cca"
+    },
+    {
+      "path": "assets/discovery_animations/16.ogv",
+      "size": 58460,
+      "sha256": "7ef25d9dc3b0e951269c8abe0be138d806dc5f0768dec0018a5346cef284197d"
+    },
+    {
+      "path": "assets/discovery_animations/17.ogv",
+      "size": 83045,
+      "sha256": "4a1fff6c4ba2c1d94896e7765b7f4d6c9f52a9c3e851962912bd6f17c07e9afd"
+    },
+    {
+      "path": "assets/discovery_animations/18.ogv",
+      "size": 126781,
+      "sha256": "a1d066590966ad013bebef04cfe93a58dbcbd389f90eb35889f7db2afaba590e"
+    },
+    {
+      "path": "assets/discovery_animations/19.ogv",
+      "size": 99088,
+      "sha256": "ab98fc195c267bea1b8370a95a4e4c5785fd199a8d2afaba5c2f0d6e5b67f1e8"
+    },
+    {
+      "path": "assets/discovery_animations/20.ogv",
+      "size": 80178,
+      "sha256": "24fa3bac0f972aa6bd465ce3950941aecf4c549733932705931554a34cf8e47d"
+    },
+    {
+      "path": "assets/discovery_animations/21.ogv",
+      "size": 76325,
+      "sha256": "b8be88a4db2fc770185bd7df60b67611d0a295432c78ca22afc3326c8fe95b13"
+    },
+    {
+      "path": "assets/discovery_animations/22.ogv",
+      "size": 53056,
+      "sha256": "423d1a0ea87fa0411d34375b27659755b4c0155e9130c7428714e07fea4c46d3"
+    },
+    {
+      "path": "assets/discovery_animations/23.ogv",
+      "size": 110253,
+      "sha256": "46eabeee2d9f091175424487d2be2681e4d9caf369c574756a858d7ae56cfecb"
+    },
+    {
+      "path": "assets/discovery_animations/24.ogv",
+      "size": 78994,
+      "sha256": "69023a8b066f66c3a2ff75db1c33bb690ff2dbaf5cd4e2d082bb2eb8f18db78c"
+    },
+    {
+      "path": "assets/discovery_animations/25.ogv",
+      "size": 91762,
+      "sha256": "58d7c0ae15fe1b4dfbdde6d58a9fc23b5592a5f5b6fe6808765bbb9360627906"
+    },
+    {
+      "path": "assets/discovery_animations/26.ogv",
+      "size": 74571,
+      "sha256": "89ac35e71a59e08e7414cb84bc3cdd4fc53c4c3ebb8556fd544105a2c7b7938d"
+    },
+    {
+      "path": "assets/discovery_animations/27.ogv",
+      "size": 45408,
+      "sha256": "c87ba105cb44507202393f376c8b47fa5920dbb8c7f039c39eee4e7caa44e4d4"
+    },
+    {
+      "path": "assets/discovery_animations/28.ogv",
+      "size": 83886,
+      "sha256": "96ac1171e535c0d10ad1aee1b0de68884100b5baa91fb2f4ca6199767d7dc9ac"
     },
     {
       "path": "assets/videos/END.ogv",
@@ -988,8 +1123,8 @@
     },
     {
       "path": "assets-manifest.json",
-      "size": 54183,
-      "sha256": "71297416ecb7a6bf3343b3ec8cfad0e008de3d919a12ba796b4a6245b206ed3a"
+      "size": 54074,
+      "sha256": "b16fd5056b831da83551d7a660ce16c5bec763fa514ed977e0af858c83560098"
     },
     {
       "path": "assets-misc.pck",
@@ -1038,13 +1173,13 @@
     },
     {
       "path": "build-version.json",
-      "size": 9415,
-      "sha256": "a47b6b24449f2582cd0b5653c4e3570968ef860a7db80db65eccfe2730b0779c"
+      "size": 9311,
+      "sha256": "59b12895a7da5fdf480419d25511f590bff8fb2be6b68c0e3ccebd2d3904bd06"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10837284,
-      "sha256": "c2f3ba6548991ce6feccd1000466a52d4dbe114468fd08e9bf811a1d2312cc2a"
+      "size": 10686469,
+      "sha256": "7d57ea3feb754e161874d121cb8f3e673b42d1ed681ffadb3f9c520155b4ed98"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1053,13 +1188,13 @@
     },
     {
       "path": "game-data.pck",
-      "size": 11170660,
-      "sha256": "6372164c7a8eb1522046ae1a52e35a70c32bc85f73a28511965ce78a52e93ee5"
+      "size": 14217072,
+      "sha256": "523d5140d27c74999048ab3d3fdfd9e28ce47ecd1536783a8b856505d6051c95"
     },
     {
       "path": "gameplay.pck",
-      "size": 2108388,
-      "sha256": "32a382a11d1904be86be7e992a1aa677c48e04bb33d712279c5ef4e38f44b2cb"
+      "size": 2251556,
+      "sha256": "89d116fd4b8bcde667a33d639d8da4c7b7387b3a23ac4c65e97cf2fda91ebd70"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1078,8 +1213,8 @@
     },
     {
       "path": "index.html",
-      "size": 92330,
-      "sha256": "3b29efeeaf14c974d0a0b7d7ee59b10984a79191842fcb80c164fc6a6faf3196"
+      "size": 92267,
+      "sha256": "b0e12f05fe32c19b769093ad371a4fb1f5bd81b46169f2c8f81bc7d7a33d1279"
     },
     {
       "path": "index.icon.png",
@@ -1093,8 +1228,8 @@
     },
     {
       "path": "index.pck",
-      "size": 23560828,
-      "sha256": "359c9e6deb1f4d68e4270cfd18c0f048bfa54bb819099a7424bc251e96366214"
+      "size": 23595296,
+      "sha256": "76c45a34196341b3ea9b57448623a0b178de402e04bdf010d5aeed74c9609de3"
     },
     {
       "path": "index.png",
@@ -1115,6 +1250,16 @@
       "path": "isolation-sw.js",
       "size": 3441,
       "sha256": "22a16433ffcd1c12e7e47244a25f8b561c590a1ef6cca80aadfa8863a4ed05ab"
+    },
+    {
+      "path": "LICENSE.DroidSans.txt",
+      "size": 581,
+      "sha256": "d0588452395c674334105d9a39e4d8627c66080f45491013e877139581a78ed1"
+    },
+    {
+      "path": "LICENSE.Godot.txt",
+      "size": 1149,
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
     },
     {
       "path": "mobile/assets-cities.001.pck",

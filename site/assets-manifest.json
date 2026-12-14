@@ -62,10 +62,7 @@
       "path": "/cds95/LANDDATA.CDS",
       "size": 1404141,
       "sha256": "c89f502309edbc4aa164e945e12a33f4309d4b97b4aee0bdec108bdac9add5de",
-      "aliases": [
-        "/cds95/LandData.CDS",
-        "/cds95/Landdata.cds"
-      ],
+      "aliases": [],
       "deferred": false
     },
     {
@@ -137,9 +134,7 @@
       "path": "/cds95/SCOMBAT.CDS",
       "size": 681240,
       "sha256": "3b9129adc843fbee2f36643c92655d37c18807d9cabaa60d22853b98b35a7c02",
-      "aliases": [
-        "/cds95/SCombat.cds"
-      ],
+      "aliases": [],
       "deferred": false
     },
     {
@@ -223,8 +218,8 @@
     {
       "url": "assets/data/story.json",
       "path": "/cds95/data/story.json",
-      "size": 1981,
-      "sha256": "7a00376b841df6ca0c6e265fee923274f6c15f2b16fca2f9205ebbf23fe5ca51",
+      "size": 1883,
+      "sha256": "6768250d403d517a415b5cb1b5f68530d5d0fa5172e6cbce94692b9571d926c0",
       "aliases": [],
       "deferred": false
     },
@@ -295,8 +290,8 @@
     {
       "url": "assets/data/records/cities.json",
       "path": "/cds95/data/records/cities.json",
-      "size": 178129,
-      "sha256": "e54fe4a6d1bff2d1bbf3bcc5f55ed3fc1a925a915b97f8eaf9fa4587c0147c3d",
+      "size": 178132,
+      "sha256": "994023ffabb0c8c1307d122182df29e0c295592f275bc749220853277934b33b",
       "aliases": [],
       "deferred": false
     },
@@ -311,8 +306,8 @@
     {
       "url": "assets/data/records/creation_occupations.json",
       "path": "/cds95/data/records/creation_occupations.json",
-      "size": 1578,
-      "sha256": "fc6caae3e782e842ed96729d0be3636f75347c1f445ffef530c514589f5fd864",
+      "size": 3106,
+      "sha256": "90eb7575c4a35964824515f53e8efcbf4ad4b1c98846c7a35cc7df1b6190e2a7",
       "aliases": [],
       "deferred": false
     },
@@ -367,8 +362,8 @@
     {
       "url": "assets/data/records/items.json",
       "path": "/cds95/data/records/items.json",
-      "size": 78826,
-      "sha256": "73aa9cd63223da629d64925448d82eadabf6cc0d746851101a1fa58b703b7479",
+      "size": 80244,
+      "sha256": "4568adf8f9e467b2b9af98e105fbb949d8adb67eb9842ee5772aeb9cf6355f91",
       "aliases": [],
       "deferred": false
     },
@@ -1392,20 +1387,20 @@
   "packs": [
     {
       "url": "index.pck",
-      "size": 23560828,
-      "sha256": "359c9e6deb1f4d68e4270cfd18c0f048bfa54bb819099a7424bc251e96366214",
+      "size": 23595296,
+      "sha256": "76c45a34196341b3ea9b57448623a0b178de402e04bdf010d5aeed74c9609de3",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2108388,
-      "sha256": "32a382a11d1904be86be7e992a1aa677c48e04bb33d712279c5ef4e38f44b2cb",
+      "size": 2251556,
+      "sha256": "89d116fd4b8bcde667a33d639d8da4c7b7387b3a23ac4c65e97cf2fda91ebd70",
       "deferred": false
     },
     {
       "url": "game-data.pck",
-      "size": 11170660,
-      "sha256": "6372164c7a8eb1522046ae1a52e35a70c32bc85f73a28511965ce78a52e93ee5",
+      "size": 14217072,
+      "sha256": "523d5140d27c74999048ab3d3fdfd9e28ce47ecd1536783a8b856505d6051c95",
       "deferred": false
     },
     {
