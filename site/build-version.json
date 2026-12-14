@@ -1,19 +1,19 @@
 {
   "version": "1.5.0",
   "channel": "web-test",
-  "built_at": "2026-12-14T09:56:54.184538+00:00",
-  "pck_sha256": "4e3a996772bed6715d5e46427781bb7b945799edb830175a57a04464fd8d5f4c",
+  "built_at": "2026-12-14T12:26:44.971766+00:00",
+  "pck_sha256": "59dc35757220ee23bb9dded6ee0ab68b440d048de529e81b8c9a0deae44b74a1",
   "packs": [
     {
       "url": "index.pck",
-      "size": 23595584,
-      "sha256": "4e3a996772bed6715d5e46427781bb7b945799edb830175a57a04464fd8d5f4c",
+      "size": 23595968,
+      "sha256": "59dc35757220ee23bb9dded6ee0ab68b440d048de529e81b8c9a0deae44b74a1",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2255364,
-      "sha256": "b39838ad3ebabdcf68e2c5dee2aca115b06371e76152a1e09878cbc72f5e618e",
+      "size": 2254852,
+      "sha256": "3298c2accacb6c4b4fc89bace475c01326b413f3790187da4560255a933afe95",
       "deferred": false
     },
     {
