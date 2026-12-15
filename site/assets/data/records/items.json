@@ -3484,19 +3484,24 @@
     {
       "id": 290,
       "user_added": 0,
-      "description_key": "item.star_chart.description",
-      "name_key": "item.star_chart.name",
-      "image": 58,
+      "description_key": "item.surveying_manual.description",
+      "name_key": "item.surveying_manual.name",
+      "image": 55,
       "buy_price": 4500,
       "sell_price": 2250,
       "effect": -1,
-      "category": 2,
+      "category": 7,
       "hint_id": -1,
       "ability_bonuses": [
         {
           "kind": "skill",
           "target": 7,
           "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 1,
+          "amount": 5
         }
       ]
     },
@@ -3505,7 +3510,7 @@
       "user_added": 0,
       "description_key": "item.chinese_phrasebook.description",
       "name_key": "item.chinese_phrasebook.name",
-      "image": 274,
+      "image": 53,
       "buy_price": 4000,
       "sell_price": 2000,
       "effect": -1,
@@ -3524,7 +3529,7 @@
       "user_added": 0,
       "description_key": "item.fencing_manual.description",
       "name_key": "item.fencing_manual.name",
-      "image": 267,
+      "image": 55,
       "buy_price": 5500,
       "sell_price": 2750,
       "effect": -1,
@@ -3539,6 +3544,517 @@
         {
           "kind": "attribute",
           "target": 2,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": 293,
+      "user_added": 0,
+      "description_key": "item.spanish_phrasebook.description",
+      "name_key": "item.spanish_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 0,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 294,
+      "user_added": 0,
+      "description_key": "item.portuguese_phrasebook.description",
+      "name_key": "item.portuguese_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 1,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 295,
+      "user_added": 0,
+      "description_key": "item.romance_phrasebook.description",
+      "name_key": "item.romance_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 2,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 296,
+      "user_added": 0,
+      "description_key": "item.germanic_phrasebook.description",
+      "name_key": "item.germanic_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 3,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 297,
+      "user_added": 0,
+      "description_key": "item.slavic_greek_phrasebook.description",
+      "name_key": "item.slavic_greek_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 4,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 298,
+      "user_added": 0,
+      "description_key": "item.arabic_phrasebook.description",
+      "name_key": "item.arabic_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 5,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 299,
+      "user_added": 0,
+      "description_key": "item.persian_phrasebook.description",
+      "name_key": "item.persian_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 6,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 300,
+      "user_added": 0,
+      "description_key": "item.hindi_phrasebook.description",
+      "name_key": "item.hindi_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 8,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 301,
+      "user_added": 0,
+      "description_key": "item.uyghur_phrasebook.description",
+      "name_key": "item.uyghur_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 9,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 302,
+      "user_added": 0,
+      "description_key": "item.african_phrasebook.description",
+      "name_key": "item.african_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 10,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 303,
+      "user_added": 0,
+      "description_key": "item.latin_american_phrasebook.description",
+      "name_key": "item.latin_american_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 11,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 304,
+      "user_added": 0,
+      "description_key": "item.southeast_asian_phrasebook.description",
+      "name_key": "item.southeast_asian_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 12,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 305,
+      "user_added": 0,
+      "description_key": "item.east_asian_phrasebook.description",
+      "name_key": "item.east_asian_phrasebook.name",
+      "image": 53,
+      "buy_price": 4000,
+      "sell_price": 2000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "language",
+          "target": 13,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": 306,
+      "user_added": 0,
+      "description_key": "item.navigation_manual.description",
+      "name_key": "item.navigation_manual.name",
+      "image": 55,
+      "buy_price": 4500,
+      "sell_price": 2250,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 0,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 4,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": 307,
+      "user_added": 0,
+      "description_key": "item.seamanship_manual.description",
+      "name_key": "item.seamanship_manual.name",
+      "image": 55,
+      "buy_price": 4500,
+      "sell_price": 2250,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 1,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 0,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": 308,
+      "user_added": 0,
+      "description_key": "item.gunnery_manual.description",
+      "name_key": "item.gunnery_manual.name",
+      "image": 55,
+      "buy_price": 5500,
+      "sell_price": 2750,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 3,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 2,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": 309,
+      "user_added": 0,
+      "description_key": "item.marksmanship_manual.description",
+      "name_key": "item.marksmanship_manual.name",
+      "image": 55,
+      "buy_price": 5500,
+      "sell_price": 2750,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 4,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 4,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": 310,
+      "user_added": 0,
+      "description_key": "item.medicine_manual.description",
+      "name_key": "item.medicine_manual.name",
+      "image": 55,
+      "buy_price": 6000,
+      "sell_price": 3000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 5,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 0,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": 311,
+      "user_added": 0,
+      "description_key": "item.rhetoric_manual.description",
+      "name_key": "item.rhetoric_manual.name",
+      "image": 55,
+      "buy_price": 5000,
+      "sell_price": 2500,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 6,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 3,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": 312,
+      "user_added": 0,
+      "description_key": "item.history_manual.description",
+      "name_key": "item.history_manual.name",
+      "image": 55,
+      "buy_price": 5000,
+      "sell_price": 2500,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 8,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 1,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": 313,
+      "user_added": 0,
+      "description_key": "item.accounting_manual.description",
+      "name_key": "item.accounting_manual.name",
+      "image": 55,
+      "buy_price": 5000,
+      "sell_price": 2500,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 9,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 1,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": 314,
+      "user_added": 0,
+      "description_key": "item.shipbuilding_manual.description",
+      "name_key": "item.shipbuilding_manual.name",
+      "image": 55,
+      "buy_price": 6000,
+      "sell_price": 3000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 10,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 1,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": 315,
+      "user_added": 0,
+      "description_key": "item.theology_manual.description",
+      "name_key": "item.theology_manual.name",
+      "image": 54,
+      "buy_price": 5000,
+      "sell_price": 2500,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 11,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 5,
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": 316,
+      "user_added": 0,
+      "description_key": "item.science_manual.description",
+      "name_key": "item.science_manual.name",
+      "image": 55,
+      "buy_price": 6000,
+      "sell_price": 3000,
+      "effect": -1,
+      "category": 7,
+      "hint_id": -1,
+      "ability_bonuses": [
+        {
+          "kind": "skill",
+          "target": 12,
+          "amount": 1
+        },
+        {
+          "kind": "attribute",
+          "target": 1,
           "amount": 5
         }
       ]
