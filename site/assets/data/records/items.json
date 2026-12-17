@@ -3501,7 +3501,7 @@
         {
           "kind": "attribute",
           "target": 1,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -3544,7 +3544,7 @@
         {
           "kind": "attribute",
           "target": 2,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -3815,7 +3815,7 @@
         {
           "kind": "attribute",
           "target": 4,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -3839,7 +3839,7 @@
         {
           "kind": "attribute",
           "target": 0,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -3863,7 +3863,7 @@
         {
           "kind": "attribute",
           "target": 2,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -3887,7 +3887,7 @@
         {
           "kind": "attribute",
           "target": 4,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -3911,7 +3911,7 @@
         {
           "kind": "attribute",
           "target": 0,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -3935,7 +3935,7 @@
         {
           "kind": "attribute",
           "target": 3,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -3959,7 +3959,7 @@
         {
           "kind": "attribute",
           "target": 1,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -3983,7 +3983,7 @@
         {
           "kind": "attribute",
           "target": 1,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -4007,7 +4007,7 @@
         {
           "kind": "attribute",
           "target": 1,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -4031,7 +4031,7 @@
         {
           "kind": "attribute",
           "target": 5,
-          "amount": 5
+          "amount": 3
         }
       ]
     },
@@ -4055,7 +4055,7 @@
         {
           "kind": "attribute",
           "target": 1,
-          "amount": 5
+          "amount": 3
         }
       ]
     }

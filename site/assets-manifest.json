@@ -363,7 +363,7 @@
       "url": "assets/data/records/items.json",
       "path": "/cds95/data/records/items.json",
       "size": 92212,
-      "sha256": "a6ec0c6f8dc1d3160b675f464dbc5d6fc30e2fa8a75792998a53651f152e8085",
+      "sha256": "39d05a537e50dc83ad76b38c518a41da5aebb6f7ae6df80c378766d028085b0b",
       "aliases": [],
       "deferred": false
     },
@@ -1387,20 +1387,20 @@
   "packs": [
     {
       "url": "index.pck",
-      "size": 23613168,
-      "sha256": "fae6f47286ab2e3cfa6a0ffd654455db2e37f30cab91d7be12d31e15cfd6e16d",
+      "size": 23613312,
+      "sha256": "afe8d412202e79abfc7b077fea5656e85953c45eb3a2dbba322cf6c3e9277f36",
       "deferred": false
     },
     {
       "url": "gameplay.pck",
-      "size": 2256020,
-      "sha256": "64737bc7812b929e71a6ad2af56dea17039d587ee535c776a4b607dc74aa7352",
+      "size": 2258284,
+      "sha256": "f0c7cae2e93a86e506bf81bae834fa28329c00b14698da15de99c66ba624c09d",
       "deferred": false
     },
     {
       "url": "game-data.pck",
       "size": 14338752,
-      "sha256": "60dc4a27b05258481ab12c3209e589fe95044f0558fa7ee0aab05d6d7b76596f",
+      "sha256": "88db46cf92a60616f2410781d945783336a4da3f429fc2b83d321ec74a05c0a0",
       "deferred": false
     },
     {
