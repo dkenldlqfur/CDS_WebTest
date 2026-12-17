@@ -1124,7 +1124,7 @@
     {
       "path": "assets-manifest.json",
       "size": 54074,
-      "sha256": "a53d92dd4e526a1769b45d3a31fed2da6d12a127e774c04d38112ae10d6335cb"
+      "sha256": "4a36b57c6a7a1ad517076aefc5744fccf94d80230a1f1af0b2cfb1f2dca6e929"
     },
     {
       "path": "assets-misc.pck",
@@ -1174,12 +1174,12 @@
     {
       "path": "build-version.json",
       "size": 9603,
-      "sha256": "8bebbe5c4bab42033af79d9cbd1989c8eb0d0dfbb96c5c9858b778fb99a6171d"
+      "sha256": "e78e261a81b9f2705dbb375a78a007825a8d9024e633e58e39f2c75698154a26"
     },
     {
       "path": "cds_native.web.wasm",
-      "size": 10698703,
-      "sha256": "5c5053a0ea75cd56539e25183c382aeea3ff8f6238ef2ab350f6c66d5bf37e95"
+      "size": 10698725,
+      "sha256": "a737efb7067016f322032d1409639f09e4173df1d53abeaffd57179842f7d45f"
     },
     {
       "path": "discovery-video-worker.js",
@@ -1194,7 +1194,7 @@
     {
       "path": "gameplay.pck",
       "size": 2258284,
-      "sha256": "f0c7cae2e93a86e506bf81bae834fa28329c00b14698da15de99c66ba624c09d"
+      "sha256": "bb2fe967479358ab5de5e8bd065df7d3d58ec63570f413a66df80ade4caee3ae"
     },
     {
       "path": "index.apple-touch-icon.png",
@@ -1214,7 +1214,7 @@
     {
       "path": "index.html",
       "size": 92267,
-      "sha256": "ef4fdee1cd478e56a8b817d051f02293d5398c05763bd2df5bd7e53e0d13b5d0"
+      "sha256": "a4dc8c318fa06833e149d0c24c28c7ddf560c62b1b19cc3d6c34736820d3389c"
     },
     {
       "path": "index.icon.png",
